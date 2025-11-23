@@ -5,15 +5,19 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "webpack server --open",
-    "build": "webpack"
+    "start": "lite-server",
+    "build": "tsc",
+    "watch": "tsc --watch"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "dependencies": {
-    "phaser": "^3.80.1"
+    "msgpack5": "^6.0.2",
+    "phaser": "^3.80.1",
+    "typescript": "^5.9.3",
+    "ws": "^8.18.3"
   },
   "devDependencies": {
     "@babel/core": "^7.28.5",
